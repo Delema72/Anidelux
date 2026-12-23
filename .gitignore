@@ -1,0 +1,18 @@
+# macOS / Xcode
+.DS_Store
+DerivedData/
+build/
+*.xcuserstate
+xcuserdata/
+# Swift package build output
+.build/
+# Signing and local secrets
+*.p12
+*.mobileprovision
+*.p8
+.env
+.env.*
+!.env.example
+# Release artifacts belong in GitHub Releases
+*.ipa
+*.xcarchive
