@@ -6,15 +6,15 @@ Anidelux — проект аниме-приложения с акцентом н
 
 ## Скачать приложение
 
-**[Скачать Anidelux 2.7.2 (.ipa)](https://raw.githubusercontent.com/Delema72/Anidelux/main/downloads/Anidelux-2.7.2-unsigned.ipa)**
+**[Скачать последнюю версию Anidelux (.ipa)](https://github.com/Delema72/Anidelux/releases/latest)**
 
-Версия: 2.7.2 (сборка 11) · 3,74 МБ · без подписи.
+Версия 2.7.4 (сборка 13) · 3,90 МБ · без подписи.
 
 Минимальная версия ОС согласно метаданным: iOS 14.0. Установка на реальном устройстве пока не проверена.
 
 [Лицензии сборки](./downloads/Anidelux-THIRD-PARTY-NOTICES.txt) · [Releases](https://github.com/Delema72/Anidelux/releases)
 
-SHA-256: `06b7ef11409731091d8159af40e4475a42608f7f45b501fcab6b630f8ba61aa6`.
+SHA-256: `f20cf4ba3166656762c067ebc7cfdc2d7dc67dc0d027b77d3be32dce957f5573`.
 
 ## Установка на iOS и iPadOS
 

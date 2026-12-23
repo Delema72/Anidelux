@@ -1,34 +1,30 @@
-name: Publish Anidelux 2.7.2
+name: Publish Anidelux 2.7.4
 on:
   push:
     branches: [main]
     paths:
       - '.github/workflows/publish-anidelux.yml'
   workflow_dispatch:
-
 permissions:
   contents: write
-
 jobs:
   publish:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Verify IPA
+      - name: Fetch and verify the exact compiled IPA
         run: |
-          echo '06b7ef11409731091d8159af40e4475a42608f7f45b501fcab6b630f8ba61aa6  downloads/Anidelux-2.7.2-unsigned.ipa' | sha256sum --check
+          set -euo pipefail
+          curl --fail --location --retry 2 --proto '=https' --proto-redir '=https' 'https://api.codemagic.io/artifacts/f420dfa0-4931-4b77-856f-486a4cb23518/fb20b32b-9bab-4b52-aa77-51585585d62a/Anidelux.ipa' --output Anidelux-2.7.4-unsigned.ipa
+          echo 'f20cf4ba3166656762c067ebc7cfdc2d7dc67dc0d027b77d3be32dce957f5573  Anidelux-2.7.4-unsigned.ipa' | sha256sum --check
+          unzip -tq Anidelux-2.7.4-unsigned.ipa
       - name: Publish release
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if gh release view v2.7.2 --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+          set -euo pipefail
+          if gh release view v2.7.4 --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
             echo "Release already exists; no changes made."
             exit 0
           fi
-          gh release create v2.7.2 \
-            downloads/Anidelux-2.7.2-unsigned.ipa \
-            downloads/Anidelux-THIRD-PARTY-NOTICES.txt \
-            --repo "$GITHUB_REPOSITORY" \
-            --target "$GITHUB_SHA" \
-            --title "Anidelux 2.7.2" \
-            --notes "Anidelux 2.7.2 (build 11). IPA без подписи. iOS 14.0+ согласно метаданным сборки. Установка на реальном устройстве пока не проверена. SHA-256: 06b7ef11409731091d8159af40e4475a42608f7f45b501fcab6b630f8ba61aa6. Уведомления о лицензиях прилагаются."
+          gh release create v2.7.4 Anidelux-2.7.4-unsigned.ipa downloads/Anidelux-THIRD-PARTY-NOTICES.txt --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "Anidelux 2.7.4" --notes-file CHANGELOG.md
