@@ -1,5 +1,7 @@
 # Anidelux
 
+<img src="./anidelux-logo.jpg" alt="Anidelux — розовый логотип с сакурой" width="120" />
+
 **Твой комфортный мир аниме на iPhone и iPad.**
 
 Anidelux — проект аниме-приложения с акцентом на удобство просмотра, красивый интерфейс и отзывчивый видеоплеер.
@@ -10,13 +12,13 @@ Anidelux — неофициальная версия Anixart. Проект не 
 
 **[Скачать последнюю версию Anidelux (.ipa)](https://github.com/Delema72/Anidelux/releases/latest)**
 
-Версия 2.8.4 (сборка 18) · 3,81 МиБ · без подписи.
+Версия 2.8.5 (сборка 19) · 6,39 МиБ · без подписи.
 
 Минимальная версия ОС согласно метаданным: iOS 14.0. Компиляция и проверка архива прошли.
 
 [Лицензии сборки](./downloads/Anidelux-THIRD-PARTY-NOTICES.txt) · [Releases](https://github.com/Delema72/Anidelux/releases)
 
-SHA-256: `4c4ac408cb69b89c12d2c671cb275b4b029d8f743007b96611b24ceb04440a3a`.
+SHA-256: `3de527b4939583ecd4e87daaed2a5e48bb8d65a038f3eae80228e54b10480d39`.
 
 ## Установка на iOS и iPadOS
 
